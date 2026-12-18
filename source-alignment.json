@@ -1,9 +1,9 @@
 {
   "schema": "receiz.standalone-source-alignment.v2",
-  "release": "129.5.0",
-  "upstreamCommit": "3267b36b88060987b509b27fec6763683ee10e98",
+  "release": "130.0.0",
+  "upstreamCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
   "upstreamState": "clean",
-  "sourceDate": "2026-11-14",
+  "sourceDate": "2026-12-18",
   "allowDistributionLabels": true,
   "files": [
     {
@@ -13,9 +13,9 @@
         "site/offline-verifier.html",
         "site/index.html"
       ],
-      "sourceSha256": "21d0544910a02baf715381386dbc40c83953ca79e27ff0c24ad542eb5218ced8",
-      "sha256": "21d0544910a02baf715381386dbc40c83953ca79e27ff0c24ad542eb5218ced8",
-      "bytes": 1003910,
+      "sourceSha256": "03c3d64c53f8e04d26af33cc046d7ac1804c195ac7ff5f8bf29559e756253dff",
+      "sha256": "03c3d64c53f8e04d26af33cc046d7ac1804c195ac7ff5f8bf29559e756253dff",
+      "bytes": 2179016,
       "adjustments": [],
       "releaseLabelPending": false
     },
@@ -25,9 +25,9 @@
         "apps/offline-record-seal.html",
         "site/offline-record-seal.html"
       ],
-      "sourceSha256": "19bb2142549f46d2fc93a62a0f2a5b6bae75892ad0bbabe54e5aba33b28f521c",
-      "sha256": "19bb2142549f46d2fc93a62a0f2a5b6bae75892ad0bbabe54e5aba33b28f521c",
-      "bytes": 1376908,
+      "sourceSha256": "056ec56c69e2312681302301d22c501ef188f8ecf809e2163352a20bc23fbe32",
+      "sha256": "056ec56c69e2312681302301d22c501ef188f8ecf809e2163352a20bc23fbe32",
+      "bytes": 2615222,
       "adjustments": [],
       "releaseLabelPending": false
     },
@@ -38,18 +38,18 @@
         "site/offline-sports-card-verifier.html"
       ],
       "sourceSha256": "7fdf0f66786460f382512c700210a345dc67e28a6fa536f10525d424367f1629",
-      "sha256": "960a5c0386683d6d91afb4b38f16d599d45f6eb82d5547ee9a798da6e7eaaa8b",
+      "sha256": "ff2c38b30e67012dac18c80005c99348a06dc0ecae5b75462a42c2085654ba22",
       "bytes": 939913,
       "adjustments": [
         {
           "slot": "footer",
           "before": "<a href=\"https://github.com/kojibai/receiz_offline_verifier\" target=\"_blank\" rel=\"noopener noreferrer\">v95.0.0</a>",
-          "after": "<a href=\"https://github.com/kojibai/receiz_offline_verifier\" target=\"_blank\" rel=\"noopener noreferrer\">v129.5.0</a>"
+          "after": "<a href=\"https://github.com/kojibai/receiz_offline_verifier\" target=\"_blank\" rel=\"noopener noreferrer\">v130.0.0</a>"
         },
         {
           "slot": "worker epoch",
           "before": "const OFFLINE_STANDALONE_SW_VERSION = \"95.0.0-official-release-v1\";",
-          "after": "const OFFLINE_STANDALONE_SW_VERSION = \"129.5.0-official-release-v1\";"
+          "after": "const OFFLINE_STANDALONE_SW_VERSION = \"130.0.0-official-release-v1\";"
         }
       ],
       "releaseLabelPending": false
@@ -61,13 +61,13 @@
         "site/offline-settlement.html"
       ],
       "sourceSha256": "5fb75d1e8364b8d9197bc1a78f0f9eb8d6ced0e1d69cd16c4c91db37ea742ca6",
-      "sha256": "836b95258184bb087275c336974434b90a601fef3ff52b4577a6e045a243e977",
+      "sha256": "24ceec94343c79171b6dac33684134038e723ef3f8bc35b33ebbe6003e108a88",
       "bytes": 53929,
       "adjustments": [
         {
           "slot": "distribution metadata only",
           "before": "<head>",
-          "after": "<head>\n<meta name=\"receiz-standalone-release\" content=\"v129.5.0\">"
+          "after": "<head>\n<meta name=\"receiz-standalone-release\" content=\"v130.0.0\">"
         }
       ],
       "releaseLabelPending": false
@@ -75,163 +75,133 @@
   ],
   "releaseRecords": [
     {
-      "source": "docs/releases/v129.5.0-checklist.md",
-      "sourceSha256": "bfe3b440fd7da275ec463f3d79ec3b092b7757aedd85c51cd2b178e9f899f2d5",
-      "sha256": "bfe3b440fd7da275ec463f3d79ec3b092b7757aedd85c51cd2b178e9f899f2d5",
-      "bytes": 9674,
+      "source": "docs/releases/v130.0.0-checklist.md",
+      "sourceSha256": "82e657577d2166b36cf37e790f45411050255da79cda553e8367f1045475b830",
+      "sha256": "82e657577d2166b36cf37e790f45411050255da79cda553e8367f1045475b830",
+      "bytes": 5315,
       "destinations": [
-        "docs/releases/v129.5.0-checklist.md",
-        "releases/v129.5.0-checklist.md"
+        "docs/releases/v130.0.0-checklist.md",
+        "releases/v130.0.0-checklist.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-commit-history.md",
-      "sourceSha256": "1986664790937e26c045e0f1c52a3151494d69975416950214aa31a26134d26f",
-      "sha256": "1986664790937e26c045e0f1c52a3151494d69975416950214aa31a26134d26f",
-      "bytes": 94599,
+      "source": "docs/releases/v130.0.0-commit-history.md",
+      "sourceSha256": "bf0656d01a91b20fcc251876b538186d229b436c15cf6976733ac3dea024f426",
+      "sha256": "bf0656d01a91b20fcc251876b538186d229b436c15cf6976733ac3dea024f426",
+      "bytes": 137389,
       "destinations": [
-        "docs/releases/v129.5.0-commit-history.md",
-        "releases/v129.5.0-commit-history.md"
+        "docs/releases/v130.0.0-commit-history.md",
+        "releases/v130.0.0-commit-history.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-compatibility.md",
-      "sourceSha256": "2b4d78dcbd2040d2ff97bce8bdb729ae032f311ce46204d5bc75a38ee3583379",
-      "sha256": "2b4d78dcbd2040d2ff97bce8bdb729ae032f311ce46204d5bc75a38ee3583379",
-      "bytes": 6163,
+      "source": "docs/releases/v130.0.0-compatibility.md",
+      "sourceSha256": "baf28d52020da7b16ebe59825b5ae691e12309c7e4f642feba50964b095c3052",
+      "sha256": "baf28d52020da7b16ebe59825b5ae691e12309c7e4f642feba50964b095c3052",
+      "bytes": 1220,
       "destinations": [
-        "docs/releases/v129.5.0-compatibility.md",
-        "releases/v129.5.0-compatibility.md"
+        "docs/releases/v130.0.0-compatibility.md",
+        "releases/v130.0.0-compatibility.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-conformance.md",
-      "sourceSha256": "1337293c0267b31343bc42c5593daa15706886ba212bfd76557a6e0d314a7fc9",
-      "sha256": "1337293c0267b31343bc42c5593daa15706886ba212bfd76557a6e0d314a7fc9",
-      "bytes": 28458,
+      "source": "docs/releases/v130.0.0-conformance.md",
+      "sourceSha256": "9f8a12e429fe1de25c02192736633fd02a9a128fb6d554629edc4ab833d56927",
+      "sha256": "9f8a12e429fe1de25c02192736633fd02a9a128fb6d554629edc4ab833d56927",
+      "bytes": 1344,
       "destinations": [
-        "docs/releases/v129.5.0-conformance.md",
-        "releases/v129.5.0-conformance.md"
+        "docs/releases/v130.0.0-conformance.md",
+        "releases/v130.0.0-conformance.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-forward-source-inventory.json",
-      "sourceSha256": "a1bc7c5730ccb0f8b02cd99db2893cd16e7db18d0af1c92a2bee158ac842a7d4",
-      "sha256": "a1bc7c5730ccb0f8b02cd99db2893cd16e7db18d0af1c92a2bee158ac842a7d4",
-      "bytes": 32674,
+      "source": "docs/releases/v130.0.0-governance.md",
+      "sourceSha256": "e989924822951abb8778b3c729b43d6891f34b03c6d03f20f1ebd2cf63f86582",
+      "sha256": "e989924822951abb8778b3c729b43d6891f34b03c6d03f20f1ebd2cf63f86582",
+      "bytes": 805,
       "destinations": [
-        "docs/releases/v129.5.0-forward-source-inventory.json",
-        "releases/v129.5.0-forward-source-inventory.json"
+        "docs/releases/v130.0.0-governance.md",
+        "releases/v130.0.0-governance.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-governance.md",
-      "sourceSha256": "daf26edd2d0de75c7cb2ece3e65628aeb7cf613d1c4f7ea50ec0a6e0aac285b8",
-      "sha256": "daf26edd2d0de75c7cb2ece3e65628aeb7cf613d1c4f7ea50ec0a6e0aac285b8",
-      "bytes": 4325,
+      "source": "docs/releases/v130.0.0-migration.md",
+      "sourceSha256": "6c705192b435c0a304c830d6c2ea84aa42fc14dad7d4863d61f20b90166d4a35",
+      "sha256": "6c705192b435c0a304c830d6c2ea84aa42fc14dad7d4863d61f20b90166d4a35",
+      "bytes": 1123,
       "destinations": [
-        "docs/releases/v129.5.0-governance.md",
-        "releases/v129.5.0-governance.md"
+        "docs/releases/v130.0.0-migration.md",
+        "releases/v130.0.0-migration.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-integration.md",
-      "sourceSha256": "7a10282d4e649012345a1e100e9ad16d72ebcd79b9abc404b8e980027ab3758d",
-      "sha256": "7a10282d4e649012345a1e100e9ad16d72ebcd79b9abc404b8e980027ab3758d",
-      "bytes": 5830,
+      "source": "docs/releases/v130.0.0-package-candidates.json",
+      "sourceSha256": "82fa9fd3fbf4dde68bc87e1c3ab1ac73705d80aaf7eaa135b2df9a50d271fc82",
+      "sha256": "82fa9fd3fbf4dde68bc87e1c3ab1ac73705d80aaf7eaa135b2df9a50d271fc82",
+      "bytes": 1251,
       "destinations": [
-        "docs/releases/v129.5.0-integration.md",
-        "releases/v129.5.0-integration.md"
+        "docs/releases/v130.0.0-package-candidates.json",
+        "releases/v130.0.0-package-candidates.json"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-migration.md",
-      "sourceSha256": "c16287c03d4d41bf4bd5e12fabf6e73fe11699b86003d104416be7424e7d9ba1",
-      "sha256": "c16287c03d4d41bf4bd5e12fabf6e73fe11699b86003d104416be7424e7d9ba1",
-      "bytes": 15052,
+      "source": "docs/releases/v130.0.0-package-publication-evidence.json",
+      "sourceSha256": "5627ee1d52cc6846456ecba7e9707217321fd8349ddfafcd35847a8070d815ae",
+      "sha256": "5627ee1d52cc6846456ecba7e9707217321fd8349ddfafcd35847a8070d815ae",
+      "bytes": 2701,
       "destinations": [
-        "docs/releases/v129.5.0-migration.md",
-        "releases/v129.5.0-migration.md"
+        "docs/releases/v130.0.0-package-publication-evidence.json",
+        "releases/v130.0.0-package-publication-evidence.json"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-package-candidates.json",
-      "sourceSha256": "189624d0094adc581490ff723b91865f8a97bece3cae40ce6853264850f5c0f0",
-      "sha256": "189624d0094adc581490ff723b91865f8a97bece3cae40ce6853264850f5c0f0",
-      "bytes": 1552,
+      "source": "docs/releases/v130.0.0-process.md",
+      "sourceSha256": "bfbf5716b095b17b79b3d2786a647825c6bdfafef7e6ce0b2387d668065aa795",
+      "sha256": "bfbf5716b095b17b79b3d2786a647825c6bdfafef7e6ce0b2387d668065aa795",
+      "bytes": 2509,
       "destinations": [
-        "docs/releases/v129.5.0-package-candidates.json",
-        "releases/v129.5.0-package-candidates.json"
+        "docs/releases/v130.0.0-process.md",
+        "releases/v130.0.0-process.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-package-publication-evidence.json",
-      "sourceSha256": "108c2c60ef0e4af12ad140708e073e3a8429ef2a449fc505e1e8afba288781bb",
-      "sha256": "108c2c60ef0e4af12ad140708e073e3a8429ef2a449fc505e1e8afba288781bb",
-      "bytes": 2832,
+      "source": "docs/releases/v130.0.0-product-truth.md",
+      "sourceSha256": "7470337e73660c10c6715f291729c9be551b483b6c288072225a050fa69f0a67",
+      "sha256": "7470337e73660c10c6715f291729c9be551b483b6c288072225a050fa69f0a67",
+      "bytes": 4506,
       "destinations": [
-        "docs/releases/v129.5.0-package-publication-evidence.json",
-        "releases/v129.5.0-package-publication-evidence.json"
+        "docs/releases/v130.0.0-product-truth.md",
+        "releases/v130.0.0-product-truth.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-process.md",
-      "sourceSha256": "22396e8b723371ae084d0781661197031205d8fd297783a5a3248d31fa76bdeb",
-      "sha256": "22396e8b723371ae084d0781661197031205d8fd297783a5a3248d31fa76bdeb",
-      "bytes": 16496,
-      "destinations": [
-        "docs/releases/v129.5.0-process.md",
-        "releases/v129.5.0-process.md"
-      ]
-    },
-    {
-      "source": "docs/releases/v129.5.0-product-truth.md",
-      "sourceSha256": "e0b2eaf669e5f443a131badafd601d657c8004b40fabd14b31e4aa024ee36553",
-      "sha256": "e0b2eaf669e5f443a131badafd601d657c8004b40fabd14b31e4aa024ee36553",
-      "bytes": 11650,
-      "destinations": [
-        "docs/releases/v129.5.0-product-truth.md",
-        "releases/v129.5.0-product-truth.md"
-      ]
-    },
-    {
-      "source": "docs/releases/v129.5.0-registry-binding.json",
-      "sourceSha256": "6fee39202a5cf7bfcca92d050de5380a1e59268371980c0f9eec0887ea0cec51",
-      "sha256": "6fee39202a5cf7bfcca92d050de5380a1e59268371980c0f9eec0887ea0cec51",
+      "source": "docs/releases/v130.0.0-registry-binding.json",
+      "sourceSha256": "42530e89c329b369121fdc780b82d0475e13fc78cb85a5432d8ae994d3cec11b",
+      "sha256": "42530e89c329b369121fdc780b82d0475e13fc78cb85a5432d8ae994d3cec11b",
       "bytes": 430,
       "destinations": [
-        "docs/releases/v129.5.0-registry-binding.json",
-        "releases/v129.5.0-registry-binding.json"
+        "docs/releases/v130.0.0-registry-binding.json",
+        "releases/v130.0.0-registry-binding.json"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-regression-lessons.md",
-      "sourceSha256": "be96fc14faf6dc406c1c62b4f2f3d0efef4bd2c2b8c38c8e0a03940c3ae3c0de",
-      "sha256": "be96fc14faf6dc406c1c62b4f2f3d0efef4bd2c2b8c38c8e0a03940c3ae3c0de",
-      "bytes": 8871,
+      "source": "docs/releases/v130.0.0-regression-lessons.md",
+      "sourceSha256": "17bc382338f4cbd65752bd8d6dd73554fa3fffd9d182d2d667199958fa074101",
+      "sha256": "17bc382338f4cbd65752bd8d6dd73554fa3fffd9d182d2d667199958fa074101",
+      "bytes": 2469,
       "destinations": [
-        "docs/releases/v129.5.0-regression-lessons.md",
-        "releases/v129.5.0-regression-lessons.md"
+        "docs/releases/v130.0.0-regression-lessons.md",
+        "releases/v130.0.0-regression-lessons.md"
       ]
     },
     {
-      "source": "docs/releases/v129.5.0-source-history.json",
-      "sourceSha256": "aa9f4bc6a39df6cb6ab8b7dfbff8054b8cc5007efbe21af2427915e46563d9fc",
-      "sha256": "aa9f4bc6a39df6cb6ab8b7dfbff8054b8cc5007efbe21af2427915e46563d9fc",
-      "bytes": 522564,
+      "source": "docs/releases/v130.0.0.md",
+      "sourceSha256": "ffebaf4f5841d7b0c666025f4d4c9141aff4ee60757c3e860b75eff0f43952c9",
+      "sha256": "ffebaf4f5841d7b0c666025f4d4c9141aff4ee60757c3e860b75eff0f43952c9",
+      "bytes": 15124,
       "destinations": [
-        "docs/releases/v129.5.0-source-history.json",
-        "releases/v129.5.0-source-history.json"
-      ]
-    },
-    {
-      "source": "docs/releases/v129.5.0.md",
-      "sourceSha256": "7f9b600a53e59c8e834f94933ac78a3fd59c685c9b38ca5b3fcf7229970a07c8",
-      "sha256": "7f9b600a53e59c8e834f94933ac78a3fd59c685c9b38ca5b3fcf7229970a07c8",
-      "bytes": 21876,
-      "destinations": [
-        "docs/releases/v129.5.0.md",
-        "releases/v129.5.0.md"
+        "docs/releases/v130.0.0.md",
+        "releases/v130.0.0.md"
       ]
     }
   ],
@@ -267,7 +237,7 @@
       "bytes": 776
     }
   ],
-  "sourceBookSha256": "f58428b1f34515e7404063071fdc11d23305c88efc3bf3e3eaa0716bd822d564",
+  "sourceBookSha256": "fcc16e8ad8819248703256ac89db1795204c4692c17d84fcabe6d0442508be65",
   "registry": {
     "source": "docs/releases/v127.0.0-constitution-registry.json",
     "digestSource": "docs/releases/v127.0.0-constitution-registry.digest",
@@ -277,7 +247,7 @@
     "digestFileSha256": "a8766e68d55394499fd7a92bb9b418c89730f375c84bc678757bdbd8a977db2e"
   },
   "previousAlignment": {
-    "path": "releases/evidence/source-alignments/v129.0.0/source-alignment.json",
-    "sha256": "16d6bff64f2a502ea89a173382989bfd1b600bfd7b0c3df21889630960af8764"
+    "path": "releases/evidence/source-alignments/v129.5.0/source-alignment.json",
+    "sha256": "23e92dc4f831cb202e3e2a22117c9f6364b5dcc4a09d0f31c20c85649c0a6941"
   }
 }

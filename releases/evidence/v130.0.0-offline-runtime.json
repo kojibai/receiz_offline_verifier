@@ -1,0 +1,95 @@
+{
+  "schema": "receiz.standalone.offline-runtime-qualification.v1",
+  "release": "130.0.0",
+  "sourceCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
+  "verifierSha256": "03c3d64c53f8e04d26af33cc046d7ac1804c195ac7ff5f8bf29559e756253dff",
+  "runs": [
+    {
+      "schema": "receiz.standalone.offline-runtime-qualification.v1",
+      "release": "130.0.0",
+      "sourceCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
+      "verifierSha256": "03c3d64c53f8e04d26af33cc046d7ac1804c195ac7ff5f8bf29559e756253dff",
+      "engine": "Chrome 159.0.8154.110",
+      "scope": "Local file opened in fresh Chrome contexts with HTTP blocked before navigation and offline mode enabled before file selection. File selection and Verify button exercised without a network connection.",
+      "checks": [
+        {
+          "input": "record.png",
+          "bytes": 105765,
+          "sha256": "ad8a69f2cbb313839cb0338445b9e9c65f37b7a2b657746aff0f91cf7c2c0896",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        },
+        {
+          "input": "example.txt",
+          "bytes": 4030,
+          "sha256": "c5f74f2b2c1dc11320037a42a67975e699308761364356fbf661898cdc0f9ed4",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        },
+        {
+          "input": "invalid.txt",
+          "bytes": 19,
+          "sha256": "baf6f4cdbd10b6dbce7214f0aa49ce2905b30c64e891c6b839b0b6d297fa9166",
+          "result": "Not verified",
+          "verified": false,
+          "httpRequests": 0
+        },
+        {
+          "input": "record.png",
+          "bytes": 105765,
+          "sha256": "ad8a69f2cbb313839cb0338445b9e9c65f37b7a2b657746aff0f91cf7c2c0896",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        }
+      ]
+    },
+    {
+      "schema": "receiz.standalone.offline-runtime-qualification.v1",
+      "release": "130.0.0",
+      "sourceCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
+      "verifierSha256": "03c3d64c53f8e04d26af33cc046d7ac1804c195ac7ff5f8bf29559e756253dff",
+      "engine": "WebKit 26.5",
+      "scope": "Local file opened in fresh WebKit contexts with HTTP blocked before navigation and all network requests refused throughout verification. File selection and Verify button exercised without a network connection.",
+      "checks": [
+        {
+          "input": "record.png",
+          "bytes": 105765,
+          "sha256": "ad8a69f2cbb313839cb0338445b9e9c65f37b7a2b657746aff0f91cf7c2c0896",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        },
+        {
+          "input": "example.txt",
+          "bytes": 4030,
+          "sha256": "c5f74f2b2c1dc11320037a42a67975e699308761364356fbf661898cdc0f9ed4",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        },
+        {
+          "input": "invalid.txt",
+          "bytes": 19,
+          "sha256": "baf6f4cdbd10b6dbce7214f0aa49ce2905b30c64e891c6b839b0b6d297fa9166",
+          "result": "Not verified",
+          "verified": false,
+          "httpRequests": 0
+        },
+        {
+          "input": "record.png",
+          "bytes": 105765,
+          "sha256": "ad8a69f2cbb313839cb0338445b9e9c65f37b7a2b657746aff0f91cf7c2c0896",
+          "result": "Verified",
+          "verified": true,
+          "httpRequests": 0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "WebKit offline emulation blocked file navigation or local file reads. WebKit passed with HTTP and HTTPS blocked independently. Physical iPhone and hosted update untested."
+  ]
+}

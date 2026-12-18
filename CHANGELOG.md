@@ -1,3 +1,7 @@
+## [v130.0.0] - 2026-12-18
+
+Canonical committed source and complete enumerated release book imported; prior release records and attestations remain immutable.
+
 ## [v129.5.0] - 2026-11-14
 
 Canonical committed source and complete enumerated release book imported; prior release records and attestations remain immutable.

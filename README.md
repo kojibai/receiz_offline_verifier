@@ -1,6 +1,15 @@
 # Receiz Offline Verifier
 
-Current release: `v129.5.0`
+Current release: `v130.0.0`
+
+Read the [complete release book](docs/releases/v130.0.0.md) and [current documentation](docs/README.md).
+
+Canonical applications and the complete 13-record release family are imported from clean committed Receiz source `7621ae640d67770e8616e23145d3217f79f13b65`. Source hashes identify bytes; they do not confer proof authority or claim browser/release qualification. The inherited v127 registry remains exact. See [source alignment](docs/source-alignment.md).
+
+## Previous release description
+
+
+Historical release: `v129.5.0`
 
 Read the [complete release book](docs/releases/v129.5.0.md) and [current documentation](docs/README.md).
 

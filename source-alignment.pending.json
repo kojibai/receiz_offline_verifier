@@ -1,7 +1,7 @@
 {
-  "release": "129.5.0",
+  "release": "130.0.0",
   "status": "source-imported-pending-qualification",
-  "upstreamCommit": "3267b36b88060987b509b27fec6763683ee10e98",
+  "upstreamCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
   "browserQualification": "not-run",
   "releaseQualification": "not-run"
 }
