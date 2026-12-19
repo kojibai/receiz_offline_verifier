@@ -56,7 +56,7 @@ export function buildInputPlan(repository,commit,{allowDistributionLabels=false,
  assert.match(commit??'',/^[a-f0-9]{40}$/,'qualified source commit is required; placeholders cannot be imported');
  assert.equal(git(repository,['rev-parse','HEAD']).trim(),commit,'source HEAD differs from the selected committed boundary');
  assert.equal(git(repository,['status','--porcelain']),'','selected source must be clean');
- assert.equal(commit,'51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b','expected exact v130.1.0 release commit');
+ assert.equal(commit,'c6ea3582dc32b06a935a253832f0a0694a062ae4','expected exact v130.1.0 release commit');
  checkSourceTag(repository,commit,prepareBeforeTag);
  const all=git(repository,['ls-tree','-r','--name-only','-z',commit,'--','docs/releases']).split('\0').filter(Boolean);
  const read=source=>git(repository,['show',commit+':'+safe(source)],null);

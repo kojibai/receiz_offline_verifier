@@ -1,7 +1,7 @@
 {
   "schema": "receiz.standalone-source-alignment.v2",
   "release": "130.1.0",
-  "upstreamCommit": "51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b",
+  "upstreamCommit": "c6ea3582dc32b06a935a253832f0a0694a062ae4",
   "upstreamState": "clean",
   "sourceDate": "2026-12-19",
   "allowDistributionLabels": true,

@@ -1,6 +1,6 @@
 # Current standalone source alignment
 
-Receiz commit `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` supplies release `130.1.0`. The release book contains 13 files with aggregate SHA-256 `17a973d2135a013156d00c4a0637bdea3f083983c5a1e8d5c1650e4cfcbf3774`.
+Receiz commit `c6ea3582dc32b06a935a253832f0a0694a062ae4` supplies release `130.1.0`. The release book contains 13 files with aggregate SHA-256 `17a973d2135a013156d00c4a0637bdea3f083983c5a1e8d5c1650e4cfcbf3774`.
 
 The importer preserves all source inputs under source-inputs/v130.1.0/ and checks each application, asset and release record against its source. Canonical verifier and Studio are byte-identical. Any explicitly selected Sports release-footer/worker epoch or settlement distribution-meta adjustment is enumerated and reproducible. Verification and Settlement JavaScript stay intact. Historical records, source-alignment receipt and inherited v127 law remain intact.
 

@@ -14,9 +14,9 @@ Submit the photo and note. When Kai continuity breaks, the enrolled Studio saves
 
 Save the sealed file. Open it again offline to inspect its signature and carried history. Existing Originals keep their exact bytes. The [release book](docs/releases/v130.1.0.md) follows the same continuity through a change of host.
 
-[Documentation](docs/README.md) · [Browser checks](docs/prepare-v130.1.0.md) · [Source alignment](docs/source-alignment.md)
+[Delivery walkthrough](docs/offline-handoff.md) · [Documentation](docs/README.md) · [Browser checks](docs/prepare-v130.1.0.md) · [Source alignment](docs/source-alignment.md)
 
-Receiz commit `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` supplies all 13 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
+Receiz commit `c6ea3582dc32b06a935a253832f0a0694a062ae4` supplies all 13 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
 
 ## Previous releases
 

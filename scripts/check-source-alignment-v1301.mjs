@@ -4,8 +4,8 @@ import path from 'node:path';
 import {APPLICATIONS,ASSETS,TARGET_RELEASE,sha256,projectApplication,enumerateReleaseFamily} from './prepare-source-alignment-v1301.mjs';
 // Filled only by applying an exact reviewed qualified-source inventory.
 const EXPECTED_CURRENT_SOURCE = JSON.parse(readFileSync(new URL('./v1301-source-pin.json', import.meta.url)));
-assert.equal(EXPECTED_CURRENT_SOURCE.upstreamCommit,'51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b');
-assert.equal(EXPECTED_CURRENT_SOURCE.inventorySha256,'e13e1ec1849bf90595e59f0bd0c3aeea3f866eadee384903628866aa0ef683eb');
+assert.equal(EXPECTED_CURRENT_SOURCE.upstreamCommit,'c6ea3582dc32b06a935a253832f0a0694a062ae4');
+assert.equal(EXPECTED_CURRENT_SOURCE.inventorySha256,'c432faa6e878d36478c2b86b282632e80b7f3c626d0e43964db7a9aa9fbb1684');
 const root=process.cwd(),read=p=>readFileSync(path.join(root,p)),json=p=>JSON.parse(read(p));
 const manifest=json('source-alignment.json');
 assert(EXPECTED_CURRENT_SOURCE,'qualified source lock is pending');

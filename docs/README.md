@@ -4,6 +4,8 @@ This directory is the public documentation set for Receiz `v130.1.0`.
 
 ## Start Here
 
+[Follow a delivery photo from submission through a restart to independent offline verification.](offline-handoff.md)
+
 - [Release v130.1.0](releases/v130.1.0.md): complete release framing, outcomes and practical use.
 - [Product truth](releases/v130.1.0-product-truth.md) and [compatibility](releases/v130.1.0-compatibility.md): implemented primitives and retained proof formats.
 - [Migration](releases/v130.1.0-migration.md) and [conformance](releases/v130.1.0-conformance.md): developer use and exact qualification boundaries.

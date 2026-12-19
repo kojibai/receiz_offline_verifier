@@ -4,7 +4,7 @@
 
 ## What the browsers checked
 
-Chrome and WebKit each opened the local verifier in five fresh contexts. Both verified the [sealed handoff example](https://github.com/kojibai/receiz/blob/51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b/public/media/handoff/handoff-example.receized.txt), rejected an unsigned text file, verified a PNG receipt and a sealed PDF, then verified the first file again in a cold context.
+Chrome and WebKit each opened the local verifier in five fresh contexts. Both verified the [sealed handoff example](https://github.com/kojibai/receiz/blob/c6ea3582dc32b06a935a253832f0a0694a062ae4/public/media/handoff/handoff-example.receized.txt), rejected an unsigned text file, verified a PNG receipt and a sealed PDF, then verified the first file again in a cold context.
 
 Chrome entered offline mode before file selection. Both engines blocked HTTP and HTTPS before opening the verifier. The [browser receipt](../releases/evidence/v130.1.0-offline-runtime.json) records zero HTTP requests in all ten checks. It binds the verifier digest, fixture digests, engine versions and outcomes. These are local desktop browser results.
 
@@ -14,7 +14,7 @@ Offline Studio signs immediately while the enrolled device holds verified Kai co
 
 ## What ships
 
-The [alignment receipt](../source-alignment.json) pins Receiz commit `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` and all 13 release records. The verifier and Studio match their upstream files byte for byte. Sports carries the release footer and worker version. Settlement carries distribution metadata. The importer keeps the v127 registry, historical receipts and governance authority intact.
+The [alignment receipt](../source-alignment.json) pins Receiz commit `c6ea3582dc32b06a935a253832f0a0694a062ae4` and all 13 release records. The verifier and Studio match their upstream files byte for byte. Sports carries the release footer and worker version. Settlement carries distribution metadata. The importer keeps the v127 registry, historical receipts and governance authority intact.
 
 Local preparation precedes the owner’s tag. The pending receipt records the import step. The browser receipt records the subsequent local checks. Tagging, hosted deployment and live verification remain separate actions.
 
