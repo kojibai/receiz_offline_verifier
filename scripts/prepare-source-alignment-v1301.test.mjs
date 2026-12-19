@@ -27,9 +27,9 @@ import {execFileSync} from 'node:child_process';
 import {mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {checkSourceTag} from './prepare-source-alignment-v1301.mjs';
+import {checkSourceTag,verifyMirrorSource} from './prepare-source-alignment-v1301.mjs';
 
-test('only local preparation accepts a missing tag and a conflicting tag always fails',t=>{
+test('published source rejects absent or conflicting tags and arbitrary mirror commits',t=>{
  const cwd=mkdtempSync(join(tmpdir(),'standalone-tag-'));
  t.after(()=>rmSync(cwd,{recursive:true,force:true}));
  const git=(...args)=>execFileSync('git',args,{cwd,encoding:'utf8'}).trim();
@@ -37,7 +37,8 @@ test('only local preparation accepts a missing tag and a conflicting tag always 
  git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','--no-gpg-sign','--allow-empty','-qm','fixture');
  const head=git('rev-parse','HEAD');
  assert.throws(()=>checkSourceTag(cwd,head),/tag is absent/);
- checkSourceTag(cwd,head,true);
+ assert.throws(()=>checkSourceTag(cwd,head,true),/tag is absent/);
+ assert.throws(()=>verifyMirrorSource(cwd,head),/unexpected mirror source/);
  git('-c','tag.gpgsign=false','tag','v130.1.0',head);
  checkSourceTag(cwd,head);
  for(const prepare of [true,false])assert.throws(()=>checkSourceTag(cwd,'0'.repeat(40),prepare),/must match release tag/);

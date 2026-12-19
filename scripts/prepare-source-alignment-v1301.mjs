@@ -42,22 +42,30 @@ export function projectApplication(source,bytes,release=TARGET_RELEASE,allowDist
  }
  return {bytes:adjustments.length?Buffer.from(text):bytes,adjustments};
 }
-// Local preparation accepts only the exact pinned Git object. Tag qualification
-// remains the default. An existing tag always has to match, including during preparation.
-export function checkSourceTag(repository,commit,prepareBeforeTag=false){
+// The published application tag precedes the standalone Academy toolchain fix.
+// Pin both objects and check the complete difference, never a generic descendant.
+export const APPLICATION_TAG_COMMIT = '51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b';
+export const MIRROR_SOURCE_COMMIT = 'c6ea3582dc32b06a935a253832f0a0694a062ae4';
+export function verifyMirrorSource(repository,commit) {
+ assert.equal(commit,MIRROR_SOURCE_COMMIT,'unexpected mirror source');
+ checkSourceTag(repository,APPLICATION_TAG_COMMIT);
+ assert.equal(git(repository,['show','-s','--format=%P',commit]).trim(),APPLICATION_TAG_COMMIT,'unexpected parent');
+ assert.deepEqual(git(repository,['diff','--name-only','--no-renames','-z',APPLICATION_TAG_COMMIT,commit]).split('\0').filter(Boolean),[
+  'docs/deferred-sealing.md','receiz-docs/README.md','receiz-docs/package.json','receiz-docs/test/isolation.test.ts',
+ ],'unexpected difference between tag and mirror source');
+}
+export function checkSourceTag(repository,commit){
  const tag='v'+TARGET_RELEASE;
  if(!git(repository,['tag','--list',tag]).trim()){
-  assert(prepareBeforeTag,'source release tag is absent');
-  return;
+  assert.fail('source release tag is absent');
  }
  assert.equal(git(repository,['rev-parse','refs/tags/'+tag+'^{commit}']).trim(),commit,'source commit must match release tag');
 }
-export function buildInputPlan(repository,commit,{allowDistributionLabels=false,prepareBeforeTag=false}={}){
+export function buildInputPlan(repository,commit,{allowDistributionLabels=false}={}){
  assert.match(commit??'',/^[a-f0-9]{40}$/,'qualified source commit is required; placeholders cannot be imported');
  assert.equal(git(repository,['rev-parse','HEAD']).trim(),commit,'source HEAD differs from the selected committed boundary');
  assert.equal(git(repository,['status','--porcelain']),'','selected source must be clean');
- assert.equal(commit,'c6ea3582dc32b06a935a253832f0a0694a062ae4','expected exact v130.1.0 release commit');
- checkSourceTag(repository,commit,prepareBeforeTag);
+ verifyMirrorSource(repository,commit);
  const all=git(repository,['ls-tree','-r','--name-only','-z',commit,'--','docs/releases']).split('\0').filter(Boolean);
  const read=source=>git(repository,['show',commit+':'+safe(source)],null);
  assert.equal(JSON.parse(read('package.json')).version,TARGET_RELEASE,'source package release mismatch');
@@ -98,9 +106,9 @@ The [local qualification record](prepare-v${TARGET_RELEASE}.md) separates file v
 
 `+previous.slice(previous.indexOf(heading));
 }
-export function applyInputPlan(root,repository,heldPlan,{prepareBeforeTag=false}={}){
+export function applyInputPlan(root,repository,heldPlan={}){
  assert.equal(heldPlan.release,TARGET_RELEASE);
- const actual=buildInputPlan(repository,heldPlan.upstreamCommit,{allowDistributionLabels:heldPlan.allowDistributionLabels,prepareBeforeTag});
+ const actual=buildInputPlan(repository,heldPlan.upstreamCommit,{allowDistributionLabels:heldPlan.allowDistributionLabels});
  assert.deepEqual(actual,heldPlan,'input inventory changed or omitted committed version-family records');
  assert(heldPlan.files.every(row=>!row.releaseLabelPending),'canonical source labels require explicit reviewed distribution projection or corrected qualified upstream; refusing a visible version downgrade');
  assert.equal(sha256(readFileSync(path.join(root,heldPlan.registry.source))),heldPlan.registry.sourceSha256,'inherited registry bytes must remain exact');
@@ -143,5 +151,5 @@ Receiz commit \`${heldPlan.upstreamCommit}\` supplies all ${heldPlan.releaseReco
  put(root,'source-alignment.json',json({...heldPlan,previousAlignment:{path:history,sha256:sha256(previousBytes)}}));put(root,'source-alignment.pending.json',json({release:TARGET_RELEASE,status:'source-imported-pending-qualification',upstreamCommit:heldPlan.upstreamCommit,browserQualification:'not-run',releaseQualification:'not-run'}));
  return {release:TARGET_RELEASE,upstreamCommit:heldPlan.upstreamCommit,releaseRecords:heldPlan.releaseRecords.length,qualified:false};
 }
-function cli(){const args=process.argv.slice(2);const option=name=>{const at=args.indexOf(name);return at<0?null:args[at+1];};const repository=option('--source-repository'),commit=option('--source-commit');assert(repository,'--source-repository is required');const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const prepareBeforeTag=args.includes('--prepare-before-tag');const apply=option('--apply');if(apply){const held=JSON.parse(readFileSync(apply));console.log(json(applyInputPlan(root,repository,held,{prepareBeforeTag})));return;}const plan=buildInputPlan(repository,commit,{prepareBeforeTag,allowDistributionLabels:args.includes('--allow-distribution-labels')});const output=option('--plan');assert(output,'--plan <new-file> or --apply <reviewed-plan> is required');writeFileSync(output,json(plan),{flag:'wx'});console.log(json({plan:output,releaseRecords:plan.releaseRecords.length,qualified:false}));}
+function cli(){const args=process.argv.slice(2);const option=name=>{const at=args.indexOf(name);return at<0?null:args[at+1];};const repository=option('--source-repository'),commit=option('--source-commit');assert(repository,'--source-repository is required');const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const apply=option('--apply');if(apply){const held=JSON.parse(readFileSync(apply));console.log(json(applyInputPlan(root,repository,held)));return;}const plan=buildInputPlan(repository,commit,{allowDistributionLabels:args.includes('--allow-distribution-labels')});const output=option('--plan');assert(output,'--plan <new-file> or --apply <reviewed-plan> is required');writeFileSync(output,json(plan),{flag:'wx'});console.log(json({plan:output,releaseRecords:plan.releaseRecords.length,qualified:false}));}
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){try{cli();}catch(error){console.error(error.message);process.exitCode=1;}}

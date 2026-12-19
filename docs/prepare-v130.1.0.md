@@ -16,12 +16,14 @@ Offline Studio signs immediately while the enrolled device holds verified Kai co
 
 The [alignment receipt](../source-alignment.json) pins Receiz commit `c6ea3582dc32b06a935a253832f0a0694a062ae4` and all 13 release records. The verifier and Studio match their upstream files byte for byte. Sports carries the release footer and worker version. Settlement carries distribution metadata. The importer keeps the v127 registry, historical receipts and governance authority intact.
 
-Local preparation precedes the owner’s tag. The pending receipt records the import step. The browser receipt records the subsequent local checks. Tagging, hosted deployment and live verification remain separate actions.
+## Compare the two revisions
 
-After tagging the Receiz application, run this from the offline verifier repository before tagging the verifier. Supply the checkout that holds the Receiz tag.
+The [Receiz v130.1.0 tag](https://github.com/kojibai/receiz/tree/v130.1.0) points to `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b`. Its immediate successor `c6ea3582dc32b06a935a253832f0a0694a062ae4` pins pnpm for the standalone Academy build, adds an isolation check and updates two documentation files. Every public application, asset and release record has the same bytes at both revisions.
+
+The [offline verifier tag](https://github.com/kojibai/receiz_offline_verifier/tree/v130.1.0) points to `6d361a0608fc140f057a18cf9ae88a83062d22bc`. Its inventory retains the exact successor used to prepare the mirror. That tag's original comparison command expected both Receiz commits to coincide. Run the corrected check from the verifier's main branch with both Receiz revisions and its tag available locally.
 
 ```sh
 node scripts/verify-v1301-tag.mjs /path/to/receiz
 ```
 
-The check validates the local distribution and requires the application tag to resolve to the exact pinned commit. It rejects an absent or conflicting tag.
+The check requires the exact published tag, the exact mirror commit, the direct parent relationship and the four named changes. It rejects any additional change. The original downloaded files, captured browser results and signed history remain intact.
