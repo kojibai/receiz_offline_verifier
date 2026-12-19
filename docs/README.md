@@ -1,8 +1,16 @@
 # Receiz Docs
 
-This directory is the public documentation set for Receiz `v130.0.0`.
+This directory is the public documentation set for Receiz `v130.1.0`.
 
 ## Start Here
+
+- [Release v130.1.0](releases/v130.1.0.md): complete release framing, outcomes and practical use.
+- [Product truth](releases/v130.1.0-product-truth.md) and [compatibility](releases/v130.1.0-compatibility.md): implemented primitives and retained proof formats.
+- [Migration](releases/v130.1.0-migration.md) and [conformance](releases/v130.1.0-conformance.md): developer use and exact qualification boundaries.
+- [Source alignment and standalone qualification](source-alignment.md), [preparation record](prepare-v130.1.0.md) and [offline runtime evidence](../releases/evidence/v130.1.0-offline-runtime.json).
+- [Checklist](releases/v130.1.0-checklist.md), [process](releases/v130.1.0-process.md), [regression lessons](releases/v130.1.0-regression-lessons.md) and [commit history](releases/v130.1.0-commit-history.md).
+
+## Historical releases
 
 - [Release v130.0.0](releases/v130.0.0.md): complete release framing, outcomes and practical use.
 - [Product truth](releases/v130.0.0-product-truth.md) and [compatibility](releases/v130.0.0-compatibility.md): implemented primitives and retained proof formats.
@@ -10,7 +18,7 @@ This directory is the public documentation set for Receiz `v130.0.0`.
 - [Source alignment and standalone qualification](source-alignment.md), [preparation record](prepare-v130.0.0.md) and [offline runtime evidence](../releases/evidence/v130.0.0-offline-runtime.json).
 - [Checklist](releases/v130.0.0-checklist.md), [process](releases/v130.0.0-process.md), [regression lessons](releases/v130.0.0-regression-lessons.md) and [commit history](releases/v130.0.0-commit-history.md).
 
-## Historical releases
+
 
 - [Release v129.5.0](releases/v129.5.0.md): complete release framing, outcomes and practical use.
 - [Product truth](releases/v129.5.0-product-truth.md) and [compatibility](releases/v129.5.0-compatibility.md): implemented primitives and retained proof formats.

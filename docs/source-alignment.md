@@ -1,10 +1,10 @@
 # Current standalone source alignment
 
-Committed source: `7621ae640d67770e8616e23145d3217f79f13b65`; release `130.0.0`; complete release book: 13 files; aggregate `fcc16e8ad8819248703256ac89db1795204c4692c17d84fcabe6d0442508be65`.
+Receiz commit `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` supplies release `130.1.0`. The release book contains 13 files with aggregate SHA-256 `17a973d2135a013156d00c4a0637bdea3f083983c5a1e8d5c1650e4cfcbf3774`.
 
-All source inputs are retained under source-inputs/v130.0.0/ and validated against current application, asset and record mirrors. Canonical verifier and Studio are byte-identical. Any explicitly selected Sports release-footer/worker epoch or settlement distribution-meta adjustment is enumerated and reproducible; it does not change verification or Settlement JavaScript. Historical records, source-alignment receipt and inherited v127 law remain intact.
+The importer preserves all source inputs under source-inputs/v130.1.0/ and checks each application, asset and release record against its source. Canonical verifier and Studio are byte-identical. Any explicitly selected Sports release-footer/worker epoch or settlement distribution-meta adjustment is enumerated and reproducible. Verification and Settlement JavaScript stay intact. Historical records, source-alignment receipt and inherited v127 law remain intact.
 
-No new proof authority, signing service, deployment, Pages workflow, tag, attestation or publication is created. The existing single CI workflow remains verification-only. Run npm test, npm run lint, npm run build and npm run release:lock, then retain browser first-paint/file/provenance evidence before release qualification.
+The [local qualification record](prepare-v130.1.0.md) separates file verification from tag and deployment status. CI checks the distribution without publishing it.
 
 ## Current governance authority
 

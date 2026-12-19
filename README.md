@@ -1,6 +1,27 @@
 # Receiz Offline Verifier
 
-Current release: `v130.0.0`
+Current release: `v130.1.0`
+
+**Your work survives the restart. Your proof outlives the app. Your application outlives its host.**
+
+You deliver a package beyond cell coverage. You seal the photo in [Offline Studio](apps/offline-record-seal.html). Your customer opens the file in [Offline Verifier](apps/offline-verifier.html) and checks the exact photo and signature on another device. Your server stays offline throughout the exchange.
+
+## If the phone restarts before signing
+
+Submit the photo and note. When Kai continuity breaks, the enrolled Studio saves an **unsealed draft** on this device. Keep the browser data and original file. Reopen the same Studio with the same identity after reconnecting. Your signer checks its verified history and seals the work automatically at the recovered pulse. The signature records when the seal completes. It makes no claim about the time of capture.
+
+## Keep the Original
+
+Save the sealed file. Open it again offline to inspect its signature and carried history. Existing Originals keep their exact bytes. The [release book](docs/releases/v130.1.0.md) follows the same continuity through a change of host.
+
+[Documentation](docs/README.md) · [Browser checks](docs/prepare-v130.1.0.md) · [Source alignment](docs/source-alignment.md)
+
+Receiz commit `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` supplies all 13 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
+
+## Previous releases
+
+
+Historical release: `v130.0.0`
 
 Read the [complete release book](docs/releases/v130.0.0.md) and [current documentation](docs/README.md).
 

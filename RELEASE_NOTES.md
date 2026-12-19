@@ -1,3 +1,7 @@
+## v130.1.0
+
+Seal a delivery photo offline and hand it to your customer. They verify the Original independently. If a restart breaks Kai before signing, Studio retains the submission locally as an unsealed draft. The original signer checks its history on recovery and signs at that pulse. [Read the release](docs/releases/v130.1.0.md) and [inspect the source](docs/source-alignment.md).
+
 ## v130.0.0
 
 Imported exact qualified-source boundary 7621ae640d67770e8616e23145d3217f79f13b65; 13 complete release records, preserved historical archives and inherited v127 registry. Distribution-label adjustments, if explicitly selected, are individually enumerated; canonical verifier/Studio bytes remain exact. Browser/release qualification is separate.

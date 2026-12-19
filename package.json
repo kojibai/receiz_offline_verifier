@@ -1,13 +1,13 @@
 {
   "name": "receiz-offline-verifier",
   "private": true,
-  "version": "130.0.0",
+  "version": "130.1.0",
   "description": "Receiz offline verifier static app and public release surfaces",
   "scripts": {
     "lint": "node scripts/check-release-surfaces.mjs && node scripts/check-source-alignment.mjs",
     "build": "node scripts/check-release-surfaces.mjs && node scripts/check-source-alignment.mjs",
     "release:lock": "node scripts/check_release_lock.mjs",
-    "test": "node --test scripts/prepare-source-alignment.test.mjs scripts/prepare-source-alignment-v1300.test.mjs && node scripts/check-release-surfaces.mjs && node scripts/check-source-alignment.mjs"
+    "test": "node --test scripts/prepare-source-alignment.test.mjs scripts/prepare-source-alignment-v1300.test.mjs scripts/prepare-source-alignment-v1301.test.mjs && node scripts/check-release-surfaces.mjs && node scripts/check-source-alignment.mjs"
   },
   "license": "MIT"
 }

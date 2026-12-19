@@ -1,3 +1,7 @@
+## [v130.1.0] - 2026-12-19
+
+Studio retains submitted work during a break in Kai continuity. The original signer resumes at recovery. Offline Verifier checks the completed Original without contacting the app or its host. Earlier proof objects and attestations keep their exact bytes.
+
 ## [v130.0.0] - 2026-12-18
 
 Canonical committed source and complete enumerated release book imported; prior release records and attestations remain immutable.
