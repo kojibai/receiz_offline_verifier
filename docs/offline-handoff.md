@@ -27,4 +27,8 @@ Open [Offline Verifier](../apps/offline-verifier.html), select the Original and 
 
 Clearing browser data or ending a private session risks losing pending work. Signed Originals already saved outside the browser retain their proof.
 
-[Inspect the browser results](prepare-v130.1.0.md) · [Review the recovery tests](releases/v130.1.0-conformance.md) · [Build a custom integration](releases/v130.1.0-migration.md)
+## Carry a public Ledger between devices
+
+The SDK’s **examples/kai-peer.html** exchanges public Ledger Originals and standalone KaiSigils over a direct connection. Compare the pairing codes and approve sharing on both screens. Close the first device. The receiving device keeps its own verified history. Export the exact files before removing browser storage. Private keys and unsealed submissions stay on the original device.
+
+[Inspect the browser results](prepare-v130.2.0.md) · [Review the v130.1 recovery tests](releases/v130.1.0-conformance.md) · [Build a custom integration](releases/v130.2.0-migration.md)

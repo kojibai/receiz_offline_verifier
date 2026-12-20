@@ -1,6 +1,6 @@
 # Artifact format (verifier-visible)
 
-This document defines the verifier-visible data contract for `v130.1.0`.
+This document defines the verifier-visible data contract for `v130.2.0`.
 
 ## Supported artifact carriers
 - PNG with text chunks.

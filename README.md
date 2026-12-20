@@ -1,6 +1,25 @@
 # Receiz Offline Verifier
 
-Current release: `v130.1.0`
+Current release: `v130.2.0`
+
+**The Original outlives the app. Now the application outlives its host.**
+
+Open a signed Original in [Offline Verifier](apps/offline-verifier.html). Disconnect the network. The recipient checks the exact file and its carried history independently. [Offline Studio](apps/offline-record-seal.html) keeps an interrupted submission on the enrolled device until the original signer recovers verified Kai. [Follow a delivery through a restart](docs/offline-handoff.md).
+
+## Carry the Ledger to the next device
+
+With the [v130.2.0 SDK](https://www.npmjs.com/package/@receiz/sdk/v/130.2.0), open **examples/kai-peer.html** on two devices. Load a signed public Ledger Original. Pair over Wi-Fi, compare the codes and approve the public exchange. Close the first device. The receiver keeps a verified copy and creates a KaiSigil locally. Save exact files before clearing browser storage.
+
+The SDK example handles pairing. The standalone verifier checks the signed files you open. Changing the calendar earns no elapsed time. An unobserved gap stays uncredited. A holder chooses which public Original to publish to a Crystal. Private custody stays with its holder.
+
+[Release book](docs/releases/v130.2.0.md) · [Migration](docs/releases/v130.2.0-migration.md) · [Documentation](docs/README.md) · [Browser checks](docs/prepare-v130.2.0.md) · [Source alignment](docs/source-alignment.md)
+
+Receiz commit `c7736fe3ca74f70b13f12c4ad02592e6a5048b93` supplies all 13 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
+
+## Previous releases
+
+
+Historical release: `v130.1.0`
 
 **Your work survives the restart. Your proof outlives the app. Your application outlives its host.**
 

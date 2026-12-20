@@ -1,3 +1,7 @@
+## [v130.2.0] - 2026-12-20
+
+Align the standalone applications with the published developer packages. The SDK carries verified public history between paired devices. The standalone verifier checks held proof offline. Earlier proof objects and attestations keep their exact bytes.
+
 ## [v130.1.0] - 2026-12-19
 
 Studio retains submitted work during a break in Kai continuity. The original signer resumes at recovery. Offline Verifier checks the completed Original without contacting the app or its host. Earlier proof objects and attestations keep their exact bytes.

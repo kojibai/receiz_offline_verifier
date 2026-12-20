@@ -1,3 +1,7 @@
+## v130.2.0
+
+Pass the public Ledger Original directly between paired devices using the SDK. The receiving device verifies its copy and continues locally. Open signed files independently in the standalone verifier. [Read the release](docs/releases/v130.2.0.md) and [inspect the source](docs/source-alignment.md).
+
 ## v130.1.0
 
 Seal a delivery photo offline and hand it to your customer. They verify the Original independently. If a restart breaks Kai before signing, Studio retains the submission locally as an unsealed draft. The original signer checks its history on recovery and signs at that pulse. [Read the release](docs/releases/v130.1.0.md) and [inspect the source](docs/source-alignment.md).
