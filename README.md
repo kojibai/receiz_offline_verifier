@@ -1,6 +1,25 @@
 # Receiz Offline Verifier
 
-Current release: `v130.2.0`
+Current release: `v131.0.0`
+
+**The Original outlives the app. Now the application outlives its host.**
+
+Open a signed Original in [Offline Verifier](apps/offline-verifier.html). Disconnect the network. The recipient checks the exact file and its carried history independently. [Offline Studio](apps/offline-record-seal.html) keeps an interrupted submission on the enrolled device until the original signer recovers verified Kai. [Follow a delivery through a restart](docs/offline-handoff.md).
+
+## Keep the work when a host disappears
+
+Save a complete Original and close the application that created it. Reopen the file here without a network connection. The verifier checks the signature and carried history from those bytes. Try an unsigned copy and see the difference. A receipt for publishing the file never substitutes for it.
+
+The [v131 SDK](https://www.npmjs.com/package/@receiz/sdk/v/131.0.0) opens the same sealed file. When a native Receiz installation reconnects, an exact delivery receipt avoids exporting the same history again. A new version still needs verification. The native Crystal carries device requests and follows separately from this offline reader.
+
+[What changed](docs/releases/v131.0.0.md) · [Upgrade with pnpm](docs/releases/v131.0.0-migration.md) · [Published packages](releases/evidence/v131.0.0-npm.json) · [Documentation](docs/README.md) · [Browser checks](docs/prepare-v131.0.0.md) · [Source alignment](docs/source-alignment.md)
+
+Receiz commit `aca579ade6c6e5e69ffb74a952284625d99300cb` supplies all 8 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
+
+## Previous releases
+
+
+Historical release: `v130.2.0`
 
 **The Original outlives the app. Now the application outlives its host.**
 

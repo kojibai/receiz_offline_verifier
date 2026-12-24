@@ -1,6 +1,6 @@
 # Literal Product Law
 
-Status: Canonical reference from `v70.0.0`; carried forward for `v130.2.0`
+Status: Canonical reference from `v70.0.0`; carried forward for `v131.0.0`
 
 Receiz doctrine is statute, not suggestion.
 

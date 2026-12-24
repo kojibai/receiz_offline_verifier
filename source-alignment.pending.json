@@ -1,8 +1,8 @@
 {
-  "release": "130.2.0",
+  "release": "131.0.0",
   "status": "source-imported-pending-qualification",
-  "upstreamCommit": "c7736fe3ca74f70b13f12c4ad02592e6a5048b93",
+  "upstreamCommit": "aca579ade6c6e5e69ffb74a952284625d99300cb",
   "browserQualification": "passed-locally",
   "releaseQualification": "pending-owner-tag-and-hosted-verification",
-  "browserEvidence": "releases/evidence/v130.2.0-offline-runtime.json"
+  "browserEvidence": "releases/evidence/v131.0.0-offline-runtime.json"
 }

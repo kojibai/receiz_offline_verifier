@@ -1,3 +1,7 @@
+## v131.0.0
+
+Reopen a signed Original after the host disappears. The standalone verifier checks the file and its carried history offline. An exact delivery receipt saves a repeat export in the native application. [Read the release](docs/releases/v131.0.0.md) and [inspect the source](docs/source-alignment.md).
+
 ## v130.2.0
 
 Pass the public Ledger Original directly between paired devices using the SDK. The receiving device verifies its copy and continues locally. Open signed files independently in the standalone verifier. [Read the release](docs/releases/v130.2.0.md) and [inspect the source](docs/source-alignment.md).

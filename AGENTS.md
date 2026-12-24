@@ -1,6 +1,6 @@
 # Receiz Agent Law
 
-Release law: `v130.2.0`
+Release law: `v131.0.0`
 
 Scale reasoning law: `docs/scale-reasoning-invariants.md`
 

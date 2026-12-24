@@ -1,3 +1,7 @@
+## [v131.0.0] - 2026-12-23
+
+Align the standalone applications with the published developer packages. A retry in the native installation reuses a receipt only for the same version, destination and identity. The standalone verifier checks held proof offline. Earlier proof objects and attestations keep their exact bytes.
+
 ## [v130.2.0] - 2026-12-20
 
 Align the standalone applications with the published developer packages. The SDK carries verified public history between paired devices. The standalone verifier checks held proof offline. Earlier proof objects and attestations keep their exact bytes.
