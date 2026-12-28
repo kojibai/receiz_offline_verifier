@@ -1,10 +1,10 @@
 # Current standalone source alignment
 
-Receiz commit `aca579ade6c6e5e69ffb74a952284625d99300cb` supplies release `131.0.0`. The release book contains 8 files with aggregate SHA-256 `8f04b5a2888c189e7fa5f5e521a639b88902aaa09255c5f6e10ddee0ee65bee7`.
+Receiz commit `59b0732232814dad1054c98a5d51a97275f37d64` supplies release `132.0.0`. The release book contains 13 files with aggregate SHA-256 `3c9febdd9071e088c6b9fd07387e70d2a852b00a5fad6791b4decefceffe3b36`.
 
-The importer preserves all source inputs under source-inputs/v131.0.0/ and checks each application, asset and release record against its source. Canonical verifier and Studio are byte-identical. Any explicitly selected Sports release-footer/worker epoch or settlement distribution-meta adjustment is enumerated and reproducible. Verification and Settlement JavaScript stay intact. Historical records, source-alignment receipt and inherited v127 law remain intact.
+The importer preserves all source inputs under source-inputs/v132.0.0/ and checks each application, asset and release record against its source. Canonical verifier and Studio are byte-identical. Any explicitly selected Sports release-footer/worker epoch or settlement distribution-meta adjustment is enumerated and reproducible. Verification and Settlement JavaScript stay intact. Historical records, source-alignment receipt and inherited v127 law remain intact.
 
-The [local qualification record](prepare-v131.0.0.md) separates file verification from tag and deployment status. CI checks the distribution without publishing it.
+The [local qualification record](prepare-v132.0.0.md) separates file verification from tag and deployment status. CI checks the distribution without publishing it.
 
 ## Current governance authority
 

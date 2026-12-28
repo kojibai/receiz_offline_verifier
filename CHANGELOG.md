@@ -1,3 +1,7 @@
+## [v132.0.0] - 2026-12-28
+
+Align the standalone applications with the published developer packages. Bind the full release record and package publication evidence to the exact source tag. The standalone verifier checks held proof offline. Earlier proof objects and attestations keep their exact bytes.
+
 ## [v131.0.0] - 2026-12-23
 
 Align the standalone applications with the published developer packages. A retry in the native installation reuses a receipt only for the same version, destination and identity. The standalone verifier checks held proof offline. Earlier proof objects and attestations keep their exact bytes.

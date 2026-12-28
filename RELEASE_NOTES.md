@@ -1,3 +1,7 @@
+## v132.0.0
+
+The Memory of Civilization. Platforms change. Humanity keeps its memory. A future custodian can verify the complete Original and its carried history even after the service that first displayed it closes. [Read the release](docs/releases/v132.0.0.md) and [inspect the source](docs/source-alignment.md).
+
 ## v131.0.0
 
 Reopen a signed Original after the host disappears. The standalone verifier checks the file and its carried history offline. An exact delivery receipt saves a repeat export in the native application. [Read the release](docs/releases/v131.0.0.md) and [inspect the source](docs/source-alignment.md).

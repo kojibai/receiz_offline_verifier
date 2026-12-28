@@ -1,6 +1,27 @@
 # Receiz Offline Verifier
 
-Current release: `v131.0.0`
+Current release: `v132.0.0`
+
+**The Memory of Civilization**
+
+Platforms change. Humanity keeps its memory.
+
+A photographer closes her first store. Years later, the buyer can still open the signed Original, check its history and show the evidence to a new custodian. The institution that kept the record no longer has to outlive the record.
+
+## See what stays with the file
+
+Save the complete Original and [Offline Verifier](apps/offline-verifier.html). Disconnect and reopen both. Check the signed file, then try an unsigned copy. [Offline Studio](apps/offline-record-seal.html) also keeps an interrupted submission on the enrolled device until the original signer recovers verified Kai. [Follow a delivery through a restart](docs/offline-handoff.md).
+
+The [v132 SDK](https://www.npmjs.com/package/@receiz/sdk/v/132.0.0) lets a new application reuse verified material. Public discovery can go directly to a distant position. The release tests reopened an Original at position 1,000,000,001 in a sparse index. A separate test verified a complete signed statement of 100,001 records. The standalone reader checks the file you hold independently of that index.
+
+[What changed](docs/releases/v132.0.0.md) · [Upgrade with pnpm](docs/releases/v132.0.0-migration.md) · [Published packages](releases/evidence/v132.0.0-npm.json) · [Documentation](docs/README.md) · [Browser checks](docs/prepare-v132.0.0.md) · [Source alignment](docs/source-alignment.md)
+
+Receiz commit `59b0732232814dad1054c98a5d51a97275f37d64` supplies all 13 release records. The verifier and Studio match that commit byte for byte. The inherited v127 registry remains intact.
+
+## Previous releases
+
+
+Historical release: `v131.0.0`
 
 **The Original outlives the app. Now the application outlives its host.**
 

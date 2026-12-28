@@ -6,4 +6,5 @@ else if(version==='130.0.0')await import('./check-source-alignment-v1300.mjs');
 else if(version==='130.1.0')await import('./check-source-alignment-v1301.mjs');
 else if(version==='130.2.0')await import('./check-source-alignment-v1302.mjs');
 else if(version==='131.0.0')await import('./check-source-alignment-v1310.mjs');
+else if(version==='132.0.0')await import('./check-source-alignment-v1320.mjs');
 else throw Error('Unsupported standalone release: '+version);
